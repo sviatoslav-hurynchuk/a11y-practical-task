@@ -1,0 +1,24 @@
+/* Accessible colour overrides: WCAG 2.1 SC 1.4.3 Contrast (Minimum), text >= 4.5:1.
+   Brand coral #ff6f61 has only 2.73:1 against white; #c63f32 keeps the hue and reaches 5.05:1. */
+
+/* inline text links inside paragraphs (Privacy Policy, Cookie Policy on form.html) */
+p a:not([class]),
+.text-primary,
+.nav-link.active,
+.nav-link.active:focus,
+.nav-link.active:hover {
+	color: #c63f32 !important;
+}
+
+/* "save 30%" badge: white text on coral background */
+.card-circle {
+	background-color: #c63f32;
+}
+
+/* primary buttons: white label on coral background */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus {
+	background-color: #c63f32;
+	border-color: #c63f32;
+}
