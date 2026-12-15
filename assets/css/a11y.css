@@ -22,3 +22,20 @@ p a:not([class]),
 	background-color: #c63f32;
 	border-color: #c63f32;
 }
+
+/* skip link: large and high-contrast (16.5:1) when it receives keyboard focus */
+#skiplink a:focus {
+	position: fixed;
+	top: 8px;
+	left: 8px;
+	z-index: 2000;
+	width: auto;
+	height: auto;
+	padding: 12px 20px;
+	background-color: #1f1f1f;
+	color: #fff;
+	font-size: 1.125rem;
+	font-weight: 600;
+	outline: 3px solid #fff;
+	box-shadow: 0 0 0 6px #1f1f1f;
+}
